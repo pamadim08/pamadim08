@@ -63,8 +63,11 @@ public class PimmadaSaknava {
 
 | Project | Tech Stack | Highlights | Repo |
 | :--- | :--- | :--- | :---: |
-| 🌿 **Chiang Mai Wellness** | Spring Boot · React · MySQL | Tourism route & location management system with interactive map integration | [![repo](https://img.shields.io/badge/-View-0369a1?style=flat-square&logo=github)](https://github.com/pamadim08/projectwellness) |
-| 🛒 **Rent Shop** | Spring Boot · MySQL | Product rental & inventory management with automated order tracking | [![repo](https://img.shields.io/badge/-View-0369a1?style=flat-square&logo=github)](https://github.com/pamadim08/RentShop) |
+| ☕ **Office Runner** | Spring Boot 3.5 · Next.js 15 · TypeScript · Supabase | Office coffee & errand ordering with coin wallet, order queue and Premium membership | [![repo](https://img.shields.io/badge/-View-0369a1?style=flat-square&logo=github)](https://github.com/pamadim08/officetood) |
+| 🌿 **Chiang Mai Wellness** | Spring Boot 3.5 · React 19 · PostgreSQL · Leaflet | Wellness-tourism route platform with interactive maps, admin & provider dashboards and email notifications | [![repo](https://img.shields.io/badge/-View-0369a1?style=flat-square&logo=github)](https://github.com/pamadim08/projectwellness) |
+| 🏦 **Banking Management System** | Spring Boot · React (Vite) · MySQL | Open and manage bank accounts, deposit/withdraw, and view live transaction history | [![repo](https://img.shields.io/badge/-View-0369a1?style=flat-square&logo=github)](https://github.com/pamadim08/bankManagement_final) |
+| 🛒 **Rent Shop** | Spring Boot · JSP · MySQL | Product rental shop with product and user management | [![repo](https://img.shields.io/badge/-View-0369a1?style=flat-square&logo=github)](https://github.com/pamadim08/RentShop) |
+| 📸 **Photobooth** | HTML · CSS · JavaScript | In-browser photobooth with 3-2-1 auto countdown, meme-pose mode, and PNG strip / GIF export | [![repo](https://img.shields.io/badge/-View-0369a1?style=flat-square&logo=github)](https://github.com/pamadim08/photoboothpb) |
 
 ---
 
@@ -99,6 +102,3 @@ public class PimmadaSaknava {
 </p>
 
 <!-- ───────────── Footer ───────────── -->
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:0369a1,100:0f172a&height=120&section=footer" alt="footer" />
-</p>

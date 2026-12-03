@@ -71,10 +71,6 @@ public class PimmadaSaknava {
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pamadim08&theme=tokyonight" alt="Profile details and contributions" />
-</p>
-
-<p align="center">
   <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pamadim08&theme=tokyonight" alt="GitHub stats" />
   <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=pamadim08&theme=tokyonight" alt="Most-committed languages" />
 </p>
@@ -83,7 +79,14 @@ public class PimmadaSaknava {
   <img src="https://streak-stats.demolab.com?user=pamadim08&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
-
+<!-- Snake animation: generated daily by .github/workflows/snake.yml -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pamadim08/pamadim08/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pamadim08/pamadim08/output/github-contribution-grid-snake.svg" />
+    <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/pamadim08/pamadim08/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</p>
 
 ---
 
